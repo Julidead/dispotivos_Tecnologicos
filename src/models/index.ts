@@ -1,0 +1,6 @@
+export type { Brand } from './brand'
+export type { Category } from './category'
+export type { Device } from './device'
+export type { Specification } from './specification'
+export type { Image } from './image'
+export type { Comment } from './comment'

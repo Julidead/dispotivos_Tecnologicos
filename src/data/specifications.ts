@@ -1,0 +1,28 @@
+import type { Specification } from '../models'
+
+export const specifications: Specification[] = [
+  { id: 1, deviceId: 1, name: 'Pantalla', value: '6.1 pulgadas OLED', sortOrder: 1 },
+  { id: 2, deviceId: 1, name: 'Procesador', value: 'A17 Pro', sortOrder: 2 },
+  { id: 3, deviceId: 1, name: 'Almacenamiento', value: '256 GB', sortOrder: 3 },
+  { id: 4, deviceId: 1, name: 'Sistema operativo', value: 'iOS 17', sortOrder: 4 },
+  { id: 5, deviceId: 2, name: 'Pantalla', value: '6.2 pulgadas AMOLED', sortOrder: 1 },
+  { id: 6, deviceId: 2, name: 'Procesador', value: 'Exynos 2400', sortOrder: 2 },
+  { id: 7, deviceId: 2, name: 'Almacenamiento', value: '128 GB', sortOrder: 3 },
+  { id: 8, deviceId: 2, name: 'Sistema operativo', value: 'Android 14', sortOrder: 4 },
+  { id: 9, deviceId: 3, name: 'Pantalla', value: '6.1 pulgadas OLED', sortOrder: 1 },
+  { id: 10, deviceId: 3, name: 'Procesador', value: 'A15 Bionic', sortOrder: 2 },
+  { id: 11, deviceId: 3, name: 'Almacenamiento', value: '128 GB', sortOrder: 3 },
+  { id: 12, deviceId: 3, name: 'Sistema operativo', value: 'iOS 16', sortOrder: 4 },
+  { id: 13, deviceId: 4, name: 'Pantalla', value: '13.6 pulgadas Liquid Retina', sortOrder: 1 },
+  { id: 14, deviceId: 4, name: 'Procesador', value: 'Apple M3', sortOrder: 2 },
+  { id: 15, deviceId: 4, name: 'Memoria', value: '16 GB unificada', sortOrder: 3 },
+  { id: 16, deviceId: 4, name: 'Almacenamiento', value: '512 GB SSD', sortOrder: 4 },
+  { id: 17, deviceId: 5, name: 'Pantalla', value: '15.6 pulgadas OLED 3.5K', sortOrder: 1 },
+  { id: 18, deviceId: 5, name: 'Procesador', value: 'Intel Core Ultra 7', sortOrder: 2 },
+  { id: 19, deviceId: 5, name: 'Memoria', value: '32 GB LPDDR5', sortOrder: 3 },
+  { id: 20, deviceId: 5, name: 'Almacenamiento', value: '1 TB SSD', sortOrder: 4 },
+  { id: 21, deviceId: 6, name: 'Pantalla', value: '15.6 pulgadas FHD', sortOrder: 1 },
+  { id: 22, deviceId: 6, name: 'Procesador', value: 'Intel Core 7', sortOrder: 2 },
+  { id: 23, deviceId: 6, name: 'Memoria', value: '16 GB', sortOrder: 3 },
+  { id: 24, deviceId: 6, name: 'Almacenamiento', value: '512 GB SSD', sortOrder: 4 },
+]

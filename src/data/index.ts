@@ -1,0 +1,6 @@
+export { brands } from './brands'
+export { categories } from './categories'
+export { devices } from './devices'
+export { specifications } from './specifications'
+export { images } from './images'
+export { comments } from './comments'
