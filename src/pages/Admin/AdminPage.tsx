@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { DeviceAdmin } from '../../components/admin/DeviceAdmin'
 import { BrandAdmin } from '../../components/admin/BrandAdmin'
+import { CategoryAdmin } from '../../components/admin/CategoryAdmin'
+import { CommentAdmin } from '../../components/admin/CommentAdmin'
 
 type AdminSection = 'devices' | 'brands' | 'categories' | 'comments'
 
@@ -63,17 +65,9 @@ export function AdminPage() {
 
       {section === 'brands' && <BrandAdmin />}
 
-      {section === 'categories' && (
-        <div className="alert alert-info">
-          Administración de categorías pendiente.
-        </div>
-      )}
+      {section === 'categories' && <CategoryAdmin />}
 
-      {section === 'comments' && (
-        <div className="alert alert-info">
-          Administración de comentarios pendiente.
-        </div>
-      )}
+      {section === 'comments' && <CommentAdmin />}
     </section>
   )
 }

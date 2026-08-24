@@ -49,5 +49,6 @@ export interface CategoryService {
 
 export interface CommentService {
   getCommentsByDeviceId(deviceId: number): Promise<Comment[]>
+  getComments(): Promise<Comment[]>
   deleteComment(id: number): Promise<boolean>
 }
